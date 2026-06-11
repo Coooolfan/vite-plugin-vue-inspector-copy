@@ -1,0 +1,39 @@
+{
+  "name": "vite-plugin-vue-inspector-copy",
+  "version": "0.1.0",
+  "description": "Copy Vue inspector source locations instead of opening an editor.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Coolfan",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com:Coooolfan/vite-plugin-vue-inspector-copy.git"
+  },
+  "files": [
+    "dist",
+    "README.zh-CN.md",
+    "README.md",
+    "package.json"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "typecheck": "tsc --noEmit",
+    "verify": "pnpm typecheck && pnpm build"
+  },
+  "peerDependencies": {
+    "vite": "^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.16"
+  }
+}
